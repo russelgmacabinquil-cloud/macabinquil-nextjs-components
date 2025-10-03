@@ -1,0 +1,29 @@
+.pcBox {
+  background: rgba(255, 255, 255, 0.9);
+  max-width: 360px;
+  margin: 30px auto;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.25);
+  border-left: 6px solid #ff8c00;
+}
+
+.pcImg {
+  border-radius: 50%;
+  width: 140px;
+  height: 140px;
+  margin-bottom: 15px;
+  border: 3px solid #2e2e2e;
+}
+
+.pcName {
+  margin: 6px 0;
+  font-size: 1.4rem;
+  color: #2e2e2e;
+}
+
+.pcAge,
+.pcDesc {
+  margin: 4px 0;
+  color: #495057;
+}

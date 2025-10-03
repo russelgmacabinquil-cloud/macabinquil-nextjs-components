@@ -1,0 +1,31 @@
+.slWrap {
+  background: rgba(255, 255, 255, 0.85);
+  max-width: 360px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 14px;
+  border: 2px solid #adb5bd;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+.slTitle {
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+  color: #2e2e2e;
+}
+
+.slRow {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.slItem {
+  background: #ff8c00;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
